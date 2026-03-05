@@ -1,0 +1,5 @@
+# linux codebook 
+# read csv file in table format
+column -s, -t < filename.csv | less -S
+# col1 - col2 in csv file 
+awk -F, 'BEGIN {OFS=","} {print $1, $2, $1 - $2}' filename.csv | column -s, -t
